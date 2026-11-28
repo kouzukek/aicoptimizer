@@ -5,7 +5,7 @@ import { recipes as generator_recipes } from "./generator";
 import { recipes as plants_recipes } from "./plants";
 import { recipes as pump_recipes } from "./pumps";
 
-import { recipes as event_260916 } from "./event_260916";
+// import { recipes as event_260916 } from "./event_260916";
 
 export const recipe_list: Recipe[] = [
   ...gears_recipes,
@@ -13,7 +13,7 @@ export const recipe_list: Recipe[] = [
   ...plants_recipes,
   ...pump_recipes,
 
-  ...event_260916,
+  // ...event_260916,
 
   {
     input: { Ferrium: 1 },
