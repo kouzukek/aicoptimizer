@@ -14,7 +14,13 @@ export const statusAtom = atom<SystemStatus>({ run_ids: [] });
 
 export const planAtom = atom<SolverRequest>({
   area: "Wuling",
-  additionalRequirements: {},
+  additionalRequirements: {
+    balance: [
+      ["CuPKG Luminarite Component", { min: 5 }],
+      ["CuPKG Heavy IC", { min: 5 }],
+      ["Lucidolite Energy Brick", { min: 10 }],
+    ],
+  },
 });
 export const areaAtom = atom(
   (get) => get(planAtom).area,

@@ -4,6 +4,7 @@ import { recipes as gears_recipes } from "./gears";
 import { recipes as generator_recipes } from "./generator";
 import { recipes as plants_recipes } from "./plants";
 import { recipes as pump_recipes } from "./pumps";
+import { recipes as v1_7 } from "./v1.7";
 
 // import { recipes as event_260916 } from "./event_260916";
 
@@ -12,6 +13,7 @@ export const recipe_list: Recipe[] = [
   ...generator_recipes,
   ...plants_recipes,
   ...pump_recipes,
+  ...v1_7,
 
   // ...event_260916,
 

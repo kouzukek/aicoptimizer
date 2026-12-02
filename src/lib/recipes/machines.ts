@@ -96,7 +96,7 @@ const _machine_list = {
   "Forge of the Sky": {
     name: "天有洪炉",
     power_use: 50,
-    limit: { Wuling: 12, Valley: 0 },
+    limit: { Wuling: 16, Valley: 0 },
   },
   "Grinding Unit": {
     name: "研磨機",
@@ -105,6 +105,30 @@ const _machine_list = {
   "Gearing Unit": {
     name: "装備部品加工機",
     power_use: 10,
+  },
+  "Forge of Equilibrium": {
+    name: "均衡炉",
+    power_use: 50,
+  },
+  "Forge of Luminance x1": {
+    name: "晦明炉",
+    power_use: 0,
+    aux: { Xiragen: { count: 6, duration: 60 } },
+  },
+  "Forge of Luminance x2": {
+    name: "晦明炉",
+    power_use: 0,
+    aux: { Xiragen: { count: 12, duration: 60 } },
+  },
+  "Forge of Luminance x3": {
+    name: "晦明炉",
+    power_use: 0,
+    aux: { Xiragen: { count: 18, duration: 60 } },
+  },
+  "Forge of Luminance x4": {
+    name: "晦明炉",
+    power_use: 0,
+    aux: { Xiragen: { count: 24, duration: 60 } },
   },
 
   "Water Purifier": {

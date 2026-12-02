@@ -130,10 +130,10 @@ export const mining_points: MiningPoints = {
   ],
   Wuling: [
     // 景玉谷
-    { resourceId: "Originium Ore", slots: { low: 2 } },
-    { resourceId: "Originium Ore", slots: { high: 2, low: 3 } },
+    { resourceId: "Originium Ore", slots: { high: 2 } },
+    { resourceId: "Originium Ore", slots: { high: 4, low: 1 } },
     { resourceId: "Originium Ore", slots: { high: 5 } },
-    { resourceId: "Originium Ore", slots: { low: 2 } },
+    { resourceId: "Originium Ore", slots: { high: 2 } },
     { resourceId: "Inergen", slots: { high: 4 } },
     // 武陵城
     { resourceId: "Ferrium Ore", slots: { high: 6 } },
@@ -160,7 +160,7 @@ export const mining_points: MiningPoints = {
     { resourceId: "Inergen", slots: { high: 3 } },
     { resourceId: "Inergen", slots: { high: 6 } },
     // 北部閉鎖区域
-    { resourceId: "Cuprium Ore", slots: { high: 1, low: 4 } },
+    { resourceId: "Cuprium Ore", slots: { high: 5 } },
     { resourceId: "Xiragen", slots: { high: 2 } },
     { resourceId: "Xiragen", slots: { high: 2 } },
     { resourceId: "Xiragen", slots: { high: 2 } },
@@ -169,5 +169,7 @@ export const mining_points: MiningPoints = {
     { resourceId: "Cuprium Ore", slots: { high: 2 } },
     { resourceId: "Cuprium Ore", slots: { high: 2, low: 1 } },
     { resourceId: "Xiragen", slots: { high: 2, low: 1 } },
+    // 廃ダム
+    { resourceId: "Cuprium Ore", slots: { high: 1, low: 3 } },
   ],
 };
