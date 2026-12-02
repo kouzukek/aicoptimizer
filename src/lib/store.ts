@@ -16,9 +16,9 @@ export const planAtom = atom<SolverRequest>({
   area: "Wuling",
   additionalRequirements: {
     balance: [
-      ["CuPKG Luminarite Component", { min: 5 }],
-      ["CuPKG Heavy IC", { min: 5 }],
-      ["Lucidolite Energy Brick", { min: 10 }],
+      ["CuPKG Luminarite Component", { min: 30 }],
+      ["CuPKG Heavy IC", { min: 30 }],
+      ["Lucidolite Energy Brick", { min: 60 }],
     ],
   },
 });

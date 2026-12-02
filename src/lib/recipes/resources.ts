@@ -110,19 +110,34 @@ export const resource_list = {
   "Yazhen Syringe [A]": { name: "芽針注射剤Ⅱ" },
   "Yazhen Syringe [C]": { name: "芽針注射剤Ⅰ" },
   "Yazhen": { name: "芽針" },
-  "HC Wuling Battery": { name: "大容量武陵バッテリー" },
-  "Lucidolite Energy Brick": { name: "輝銅エネルギーブロック" },
-  "CuPKG Heavy IC": { name: "銅封重モジュール" },
+
+  "L-Cuprium": { name: "赤銅・明" },
+  "Luminarite": { name: "息壌・明" },
+  "T-Cuprium": { name: "赤銅・晦" },
+  "Turbidarite": { name: "息壌・晦" },
+  "Equprium": { name: "衡銅" },
+  "Equiranite": { name: "衡息壌" },
+  "Equprium Gas": { name: "衡銅ガス", prevent_overflow: true },
+  "Equiragen": { name: "衡息壌ガス", prevent_overflow: true },
+  "Turbid Lucidolite Gas": { name: "輝銅ガス・濁", prevent_overflow: true },
+  "Clean Lucidolite Gas": { name: "輝銅ガス・清", prevent_overflow: true },
+  "L-Cuprium Part": { name: "赤銅部品・明" },
+  "T-Cuprium Part": { name: "赤銅部品・晦" },
+  "Lucidolite Part": { name: "輝銅部品" },
   "CuPKG Luminarite Component": { name: "銅封明壌部品" },
-  "L-Cuprium Part": { name: "" },
-  "Luminarite": { name: "" },
-  "Turbidarite": { name: "" },
-  "Equiranite": { name: "" },
-  "L-Cuprium": { name: "" },
-  "T-Cuprium": { name: "" },
-  "Equprium": { name: "" },
+  "CuPKG Heavy IC": { name: "銅封重モジュール" },
+  "Lucidolite Energy Brick": { name: "輝銅エネルギーブロック" },
   "Lucidolite": { name: "輝銅" },
   "Lucidorite Part": { name: "輝銅部品" },
+  "HC Wuling Battery": { name: "大容量武陵バッテリー" },
+  "Cuprium Canister (Equprium Gas)": { name: "赤銅圧力タンク(衡銅ガス)" },
+  "Cuprium Canister (Equiragen)": { name: "赤銅圧力タンク(衡息壌ガス)" },
+  "Cuprium Canister (Turbid Lucidolite Gas)": {
+    name: "赤銅圧力タンク(輝銅ガス・濁)",
+  },
+  "Cuprium Canister (Clean Lucidolite Gas)": {
+    name: "赤銅圧力タンク(輝銅ガス・清)",
+  },
 
   "Xiranite Chubby Lung": { name: "息壌龍泡泡" },
   "Proto Chubby Lung Shell": { name: "実験用龍泡泡シェル" },
@@ -152,7 +167,7 @@ export const resource_group: Group = {
   Gasses: ["Inergen", "Xiragen"],
   Plants: ["Buckflower", "Citrome", "Aketine", "Sandleaf", "Yazhen", "Jincao"],
   Products: {
-    Parts: [
+    "Parts": [
       "Origocrust",
       "Amethyst Part",
       "Ferrium Part",
@@ -164,7 +179,7 @@ export const resource_group: Group = {
       "Xiranite",
       "Heavy Xiranite",
     ],
-    Bottles: [
+    "Bottles": [
       "Amethyst Bottle",
       "Cryston Bottle",
       "Ferrium Bottle",
@@ -173,7 +188,7 @@ export const resource_group: Group = {
       "Hetonite Bottle",
       "Cuprium Canister",
     ],
-    Components: [
+    "Components": [
       "Amethyst Component",
       "Ferrium Component",
       "Cryston Component",
@@ -182,7 +197,7 @@ export const resource_group: Group = {
       "Cuprium Component",
       "Pyrrolite Component",
     ],
-    Medicines: [
+    "Medicines": [
       "Buck Capsule [C]",
       "Buck Capsule [B]",
       "Buck Capsule [A]",
@@ -194,7 +209,7 @@ export const resource_group: Group = {
       "Jincao Drink",
       "Jincao Tea",
     ],
-    Batteries: [
+    "Batteries": [
       "Originium Ore",
       "LC Valley Battery",
       "SC Valley Battery",
@@ -202,7 +217,12 @@ export const resource_group: Group = {
       "LC Wuling Battery",
       "SC Wuling Battery",
     ],
-    Miscs: ["Industrial Explosive"],
+    "Zone Rebuilding": [
+      "CuPKG Luminarite Component",
+      "CuPKG Heavy IC",
+      "Lucidolite Energy Brick",
+    ],
+    "Miscs": ["Industrial Explosive"],
   },
   All: resource_ids.toSorted((a, b) =>
     resource_list[a].name.localeCompare(resource_list[b].name, "ja"),
